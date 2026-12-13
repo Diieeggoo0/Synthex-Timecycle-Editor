@@ -4,7 +4,7 @@
 
 **Editor visual de Timecycle para FiveM — Curvas de 24h, Colores RGB, Packs en 1 Clic y Backups Seguros**
 
-[![Descargar](https://img.shields.io/badge/DESCARGAR-SETUP%20v4.0.1-00e59b?style=for-the-badge&logo=windows)](https://github.com/Diieeggoo0/Synthex-Timecycle-Editor/releases/latest)
+[![Descargar](https://img.shields.io/badge/DESCARGAR-SETUP%20v4.0.2-00e59b?style=for-the-badge&logo=windows)](https://github.com/Diieeggoo0/Synthex-Timecycle-Editor/releases/latest)
 [![Plataforma](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-1f2937?style=for-the-badge)](https://github.com/Diieeggoo0/Synthex-Timecycle-Editor/releases/latest)
 [![Idiomas](https://img.shields.io/badge/Idiomas-ES%20%7C%20EN%20%7C%20PT%20%7C%20FR%20%7C%20DE-0ea5e9?style=for-the-badge)](https://github.com/Diieeggoo0/Synthex-Timecycle-Editor/releases/latest)
 [![Discord](https://img.shields.io/badge/Discord-SYNTECH%20Labs-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/453Jn4QccJ)
@@ -21,7 +21,7 @@
 
 ---
 
-## Novedades de la Versión v4.0.1
+## Novedades de la Versión v4.0.2
 
 - **Multilenguaje completo con banderas**: Español (ES), English (EN), Português (PT), Français (FR) y Deutsch (DE).
 - **Aplicación Transaccional Segura**: Pantalla previa *Revisar cambios (Diff)*, copia de seguridad automática, verificación SHA-256 y rollback si ocurre cualquier fallo.
@@ -46,7 +46,7 @@
 
 ## Descarga e Instalación (Windows x64)
 
-1. Descarga **`Synthex Time Editor Setup 4.0.1.exe`** desde la sección **[Releases](https://github.com/Diieeggoo0/Synthex-Timecycle-Editor/releases/latest)** (verifica la integridad con `SHA256SUMS.txt`).
+1. Descarga **`Synthex Time Editor Setup 4.0.2.exe`** desde la sección **[Releases](https://github.com/Diieeggoo0/Synthex-Timecycle-Editor/releases/latest)** (verifica la integridad con `SHA256SUMS.txt`).
 2. Ejecuta el instalador y acepta la licencia de **Uso Personal**.
 3. Al finalizar, marca **Ejecutar Synthex Time Editor**.
 4. Inicia sesión con tu cuenta de **Discord** (requiere pertenecer a **[SYNTECH Labs](https://discord.gg/453Jn4QccJ)** con rol **Cliente**, **Comprador** o **VIP**).
